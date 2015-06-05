@@ -28,6 +28,7 @@ You can then use OmniScrape! :)
          ("http://en.wikipedia.org/wiki/List_of_massively_multiplayer_online_role-playing_games", 0, "http://en.wikipedia.org")
 
    1.2.2 How it works
+
          The CrawlScrape method takes three values: a url, depth, and a sub_url
 
          url : this is the page that you want to crawl from. The method will crawl all viable links from the 
