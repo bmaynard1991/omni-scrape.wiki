@@ -20,10 +20,13 @@ You can then use OmniScrape! :)
 1.2 CrawlScrape
 
    1.2.1 Calling the method
+
          In order to call the CrawlScrape method, you will need to write:
          OmniScrape.CrawlScrape(url, depth, sub_url)
+
          the parameters are of type string, index, and string.
          after including Omniscrape (see *Implementation)
+
          e.g. OmniScrape.CrawlScrape
          ("http://en.wikipedia.org/wiki/List_of_massively_multiplayer_online_role-playing_games", 0, "http://en.wikipedia.org")
 
