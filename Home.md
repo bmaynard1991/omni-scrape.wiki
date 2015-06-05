@@ -10,9 +10,9 @@ Then you will need to write the following at the top of your script file (includ
 You can then use OmniScrape! :)
 
 1.1 index
-   1.2 CrawlScrape
-   1.2.1 Calling the method
-   1.2.2 How it works
+   (1.2) CrawlScrape
+   (1.2.1) Calling the method
+   (1.2.2) How it works
 
 1.2 CrawlScrape
 
