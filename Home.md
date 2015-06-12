@@ -16,6 +16,14 @@ You can then use OmniScrape! :)
    -(1.2.1) Calling the method
 
    -(1.2.2) How it works
+   
+   -(1.3) Localize
+
+   -(1.3.1) Calling the method
+
+   -(1.3.2) How it works
+
+
 
 1.2 CrawlScrape
 
@@ -35,11 +43,39 @@ You can then use OmniScrape! :)
          The CrawlScrape method takes three values: a url, depth, and a sub_url
 
          url : this is the page that you want to crawl from. The method will crawl all viable links from the 
-               page.  note: currently if you pass a sub_url, only internal links will work.
+               page.  
 
          depth: currently unimplemented just set it to 0.
 
-         sub_url : currently, this will be appended to all links when scraping.  If links you want are
-                   external pass an empty string.  note: will work on handling both internal and external soon
+         sub_url : Prefixes links that are internal to the site.
+
+
+
+1.3 Localize
+
+   1.3.1 Calling the method
+
+         In order to call the Localize method, you will need to write:
+         OmniScrape.Localize(url, depth, sub_url)
+
+         the parameters are of type string, index, and string.
+         after including Omniscrape (see *Implementation)
+
+         e.g. OmniScrape.Localize
+         ("http://www.w3schools.com", 1, "http://www.w3schools.com")
+
+   1.3.2 How it works
+
+         The Localize method takes three values: a url, depth, and a sub_url
+
+         url : The page to begin crawling from.   
+
+         depth: Determines how many layers deep to crawl.  Warning: Grows extremely fast!!! 
+
+         NOTE: Currently duplicates pages linked to multiple times, this will be fixed soon.
+
+         sub_url : Prefixes links that are internal to the site.
+
+
 
 
